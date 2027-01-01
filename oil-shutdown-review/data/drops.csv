@@ -1,4 +1,4 @@
-terminal,first_month,last_month,usual_thousand_bpd,lowest_share,million_barrels_lost,value_usd_billion,recovered
+terminal,first_month,last_month,usual_thousand_bpd,lowest_share,million_barrels_deferred,value_usd_billion,recovered
 Forcados,2022-05,2022-12,270.4,0.02,32.2,3.23,yes
 Bonny,2022-02,2023-01,148.4,0.05,31.4,3.21,no
 Brass,2022-03,2023-02,55.9,0.11,10.6,1.06,no
